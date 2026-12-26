@@ -1,0 +1,20 @@
+
+# Trained model
+*.pth
+
+# Processing history
+processing_history.csv
+
+# Generated outputs
+Saved_Results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# macOS files
+.DS_Store
